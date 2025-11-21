@@ -5,8 +5,8 @@
 
 A recipe of sweet, half-moon-shaped dumplings with cherry.
 
-## [Filipino Chicken Adobo](https://www.thekitchn.com/filipino-chicken-adobo-recipe-23652486)
-[Archived Link](https://web.archive.org/web/20251008233904/https://www.thekitchn.com/filipino-chicken-adobo-recipe-23652486)
+## [Filipino Chicken Adobo](https://andrewzimmern.com/recipes/chicken-adobo/)
+[Archived Link](https://web.archive.org/web/20250908181420/https://andrewzimmern.com/recipes/chicken-adobo/)
 
 A bold, vinegary, and savory Filipino classic chicken-adobo.
 
